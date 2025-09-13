@@ -178,7 +178,7 @@ export default function Home() {
               {filteredDevices.map(device => (
                 <article key={device.id} className="border border-gray-200 rounded-lg p-4 hover:shadow-lg transition-shadow bg-white" role="listitem">
                   <div className="flex justify-between items-start mb-3">
-                    <h3 className="font-semibold text-lg text-gray-900 line-clamp-2">{device.name}</h3>
+                    <h3 className="font-semibold text-lg text-gray-900">{device.name}</h3>
                     <button
                       className="text-gray-400 hover:text-red-500 transition-colors focus:ring-2 focus:ring-blue-500 rounded"
                       aria-label={`${device.name} 관심 목록에 추가`}
@@ -215,7 +215,7 @@ export default function Home() {
                     </span>
                   </div>
 
-                  <p className="text-gray-600 text-sm mb-3 line-clamp-3">{device.description}</p>
+                  <p className="text-gray-600 text-sm mb-3">{device.description}</p>
 
                   <div className="mb-4">
                     <h4 className="text-sm font-medium text-gray-900 mb-2">주요 기능:</h4>
@@ -236,7 +236,6 @@ export default function Home() {
                     <button
                       onClick={() => setSelectedDevice(device)}
                       className="w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700 focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-colors"
-                      aria-describedby={`device-${device.id}-description`}
                     >
                       자세히 보기
                     </button>
@@ -247,7 +246,7 @@ export default function Home() {
                       </p>
                     )}
                   </div>
-                </div>
+                </article>
               ))}
             </div>
           )}
